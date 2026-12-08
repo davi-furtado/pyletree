@@ -1,10 +1,9 @@
 """Entry point for PyleTree CLI."""
 
+import argparse
+import sys
 from json import dumps
 from pathlib import Path
-import sys
-import argparse
-from typing import List
 
 from .cli import parse_cmd_line_arguments
 from .pyletree import FileTree
@@ -34,18 +33,18 @@ def main() -> None:
         text_only: bool = args.text_only is not None
         text_only_indent: int = args.text_only if args.text_only is not None else 2
 
-        git_mode: bool | List[str] = args.git
-        use_gitignore: bool | List[str] = args.gitignore
-        ignore_patterns: List[str] | None = args.ignore
+        git_mode: bool | list[str] = args.git
+        use_gitignore: bool | list[str] = args.gitignore
+        ignore_patterns: list[str] | None = args.ignore
 
         if git_mode is not False:
-            use_gitignore = git_mode if git_mode else ["."]
+            use_gitignore = git_mode if git_mode else True
             if ignore_patterns is None:
                 ignore_patterns = [".git"]
             elif ".git" not in ignore_patterns:
                 ignore_patterns.append(".git")
         elif use_gitignore is not False:
-            use_gitignore = use_gitignore if use_gitignore else ["."]
+            use_gitignore = use_gitignore if use_gitignore else True
 
         tree: FileTree = FileTree(
             root_dir=root_dir,

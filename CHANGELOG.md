@@ -5,6 +5,27 @@ All notable changes to PyleTree are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.8.0] - 2026-12-08
+
+### Changed
+- **Minimum Python version is now 3.10** (the code already used `X | Y` annotations, which failed to import on 3.8/3.9)
+- `ignore` is now stored as an ordered list (was a set) so gitignore-style negations (`!pattern`) work
+- `-g` / `-git` without arguments now use the `.gitignore` of the tree root, and `.gitignore` files in subdirectories are honored
+- `.gitignore` files are read as UTF-8
+- `FileTree` raises `ValueError` for contradictory options (`dir_only`+`files_only`, `dirs_first`+`files_first`, negative depth/indent, invalid `sort_size`)
+- Entries differing only by case now sort deterministically
+
+### Fixed
+- Memory leak from `lru_cache` on instance methods; caches are now per instance and refreshed on each render
+- Changing attributes (`ignore`, `filter`, `depth_level`, ...) after the first render had no effect
+- Infinite recursion on symlink loops, and `ValueError` when filtering with symlinks pointing outside the root
+- Directories containing only ignored matches no longer appear when using `filter`
+- Redundant directory scan for the root pipe line
+
+### Added
+- `pytest` test suite, `ruff` linting, `py.typed` marker, package classifiers/URLs
+- CI now runs on Linux and Windows for Python 3.10-3.14
+
 ## [2.7.0] - 2025-12-15
 
 ### Added

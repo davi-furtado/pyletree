@@ -4,9 +4,9 @@
 
 **PyleTree** is a lightweight, fast Python CLI tool and library for generating directory tree diagrams. It combines a user-friendly command-line interface with a comprehensive Python API, enabling both CLI-driven workflows and programmatic integration into Python scripts.
 
-- **Primary Language**: Python (3.8+)
+- **Primary Language**: Python (3.10+)
 - **Build System**: UV (modern, fast Python build tool)
-- **Current Version**: 2.7.0
+- **Current Version**: 2.8.0
 - **License**: MIT
 - **Primary Use**: CLI tool + Python library
 - **Target Users**: Developers, DevOps engineers, documentation creators
@@ -39,7 +39,7 @@ pyletree/
 
 | Component                | Technology   | Notes                                      |
 | ------------------------ | ------------ | ------------------------------------------ |
-| **Language**             | Python 3.8+  | Broad compatibility for widespread use     |
+| **Language**             | Python 3.10+ | Modern typing syntax (`X | Y`)             |
 | **Build**                | UV           | Modern, fast Python package build tool     |
 | **Dependencies**         | `pathspec`   | Gitignore-style pattern matching           |
 | **Docs**                 | Zensical     | Auto-deployed on push to main              |
@@ -94,13 +94,7 @@ uv run zensical build
 
 ## Testing
 
-**Current Status**: The repository does not have an automated test suite configured. All validation occurs through:
-
-- Manual testing during development
-- Integration testing via the live CLI
-- Documentation examples (implicitly tested via docs site)
-
-**To add tests in the future**: Create a `tests/` directory with a test runner (e.g., `pytest`) and add CI automation in `.github/workflows/test.yml`.
+Tests live in `tests/` and run with `uv run pytest`. Lint with `uv run ruff check .` and `uv run black --check .`. CI (`.github/workflows/ci.yml`) runs lint, tests, build and CLI smoke tests on Linux and Windows for Python 3.10-3.14.
 
 ## Key Patterns and Conventions
 
@@ -138,7 +132,7 @@ The tool supports multiple output modes:
 
 ### Sorting & Sizing
 
-- **Default Sort**: Alphabetical (case-sensitive)
+- **Default Sort**: Alphabetical (case-insensitive, ties broken by exact name)
 - **Size-Based Sort**: `-b` (biggest first) or `-s` (smallest first)
 - **Reverse**: `-r` inverts sort order
 - **Mutually Exclusive**: Size sorting and alpha sort are mutually exclusive flags
@@ -162,10 +156,9 @@ The tool supports multiple output modes:
 - **Steps**: Builds the Zensical site and deploys it to GitHub Pages
 - **Result**: Accessible at https://davi-furtado.github.io/pyletree
 
-### No PR/Test CI
+### PR/Test CI
 
-- ⚠️ Currently no CI for PRs or branch pushes
-- Consider adding: `test.yml` for unit tests, `lint.yml` for code quality
+- `ci.yml` runs on PRs and pushes to `main` (lint, pytest, build, CLI smoke test)
 
 ## Adding a New Feature
 
@@ -216,7 +209,7 @@ The tool supports multiple output modes:
 ### When Fixing Bugs
 
 - **Preserve public API**: `FileTree` parameters should not change without a major version bump
-- **Size caching**: The `_size_cache` is used for performance; invalidate on parameter changes
+- **Size caching**: `_size_cache` is per instance and reset on every render/`get_dict_tree()`/`get_path()` call, so changing public attributes between renders takes effect
 - **Path handling**: Windows and Unix paths are handled differently; test both `/` and `\` separators
 
 ### When Releasing

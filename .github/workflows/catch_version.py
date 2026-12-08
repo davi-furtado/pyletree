@@ -6,8 +6,9 @@ Useful for determining if a new release tag should be created.
 import os
 import subprocess
 import sys
-import tomllib
 from typing import Literal
+
+import tomllib
 
 
 def get_pyproject_version() -> str:

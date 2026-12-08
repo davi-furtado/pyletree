@@ -1,8 +1,6 @@
-"""Top-level package for PyleTree."""
-
 """Top-level PyleTree package interface."""
 
-from importlib.metadata import version, PackageNotFoundError
+from importlib.metadata import PackageNotFoundError, version
 
 from .pyletree import FileTree
 
