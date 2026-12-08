@@ -151,3 +151,17 @@ def test_symlink_outside_root_with_filter(project, tmp_path_factory):
     except (OSError, NotImplementedError):
         pytest.skip("symlinks not available")
     assert "x.py" in str(FileTree(project, filter=["*.py"]))
+
+
+def test_cli_prints_tree_with_legacy_stdout_encoding(project):
+    import subprocess
+    import sys
+
+    env = {**os.environ, "PYTHONIOENCODING": "cp1252"}
+    result = subprocess.run(
+        [sys.executable, "-m", "pyletree", str(project), "-dl", "1"],
+        capture_output=True,
+        env=env,
+    )
+    assert result.returncode == 0, result.stderr
+    assert "│".encode() in result.stdout
