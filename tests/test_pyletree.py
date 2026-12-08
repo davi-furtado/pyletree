@@ -138,7 +138,7 @@ def test_symlink_loop_does_not_recurse(project):
     tree = FileTree(project, filter=["*.nomatch"])
     assert str(tree)  # filter traversal terminates
     out = lines(FileTree(project))
-    assert sum("loop" in line for line in out) == 1
+    assert sum(line.endswith("loop/") for line in out) == 1
     assert FileTree(project).get_dict_tree()
     assert FileTree(project, dir_size=True).get_path("*")
 
