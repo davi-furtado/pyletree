@@ -190,7 +190,6 @@ pyletree/
 ├── .dockerignore
 ├── .editorconfig
 ├── .gitignore
-├── .mcp.json
 ├── .python-version
 ├── AGENTS.md
 ├── CHANGELOG.md

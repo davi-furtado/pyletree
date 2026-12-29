@@ -43,7 +43,7 @@ pyletree/
 | **Dependencies**         | `pathspec`   | Gitignore-style pattern matching           |
 | **Docs**                 | Zensical     | Auto-deployed on push to main              |
 | **Package Distribution** | PyPI         | Automated release workflow on version bump |
-| **Docs Hosting**         | GitHub Pages | Deployed from `gh-pages` branch            |
+| **Docs Hosting**         | GitHub Pages | Deployed by GitHub Actions (`docs.yml`)    |
 
 ## Build & Run
 
