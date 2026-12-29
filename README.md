@@ -1,20 +1,28 @@
-<h1 align="center">PyleTree</h1>
-
 <div align="center">
 
-![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+# PyleTree
 
-![Version 2.7.0](https://img.shields.io/badge/version-2.7.0-orange?style=for-the-badge)
-![License MIT](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
+_A simple and fast CLI tool to generate directory tree diagrams._
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+[![PyPI](https://img.shields.io/pypi/v/pyletree?style=for-the-badge&logo=pypi&logoColor=white&color=orange)](https://pypi.org/project/pyletree/)
+[![License MIT](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](https://github.com/davi-furtado/pyletree/blob/main/LICENSE)
+
+🇺🇸 English | [🇧🇷 Português](https://github.com/davi-furtado/pyletree/blob/main/pt.md)
+
+[See the docs](https://davi-furtado.github.io/pyletree/)
 
 </div>
 
-<p align="center"><i>PyleTree is a simple and fast CLI tool to generate directory tree diagrams.</i></p>
+## About
 
-[See the docs](https://davi-furtado.github.io/pyletree)
+PyleTree prints the structure of a folder as a tree, in the terminal or from your own Python code. It is a fork of RP Tree, by Leodanis Pozo Ramos.
 
-## Table of Contents
+![PyleTree in the terminal, showing a project with file and folder sizes](https://raw.githubusercontent.com/davi-furtado/pyletree/main/docs/assets/capa.webp)
 
+### Table of contents
+
+- [Features](#features)
 - [Installation](#installation)
 - [Usage](#usage)
 - [Options](#options)
@@ -32,12 +40,31 @@
   + [Parameters](#parameters)
   + [Methods](#methods)
 - [Sample Output](#sample-output)
-- [Features](#features)
-- [Release History](#release-history)
+- [Development](#development)
+- [Release history](#release-history)
+- [Contributing](#contributing)
 - [Authors](#authors)
 - [License](#license)
 
+## Features
+
+- Clean and readable tree output
+- `.gitignore` support (it does not ignore either the `.git` directory or the `.gitignore` file; if you want to ignore them, add them to the ignore patterns)
+- Custom ignore patterns
+- Include-only filter patterns with smart directory inclusion
+- Depth limiting
+- Flexible sorting (alphabetical, directories/files first, by size)
+- Reverse sort order
+- File and directory size display
+- Path-focused tree view
+- Text-only mode with configurable indentation
+- Dictionary (JSON) output format
+- Optional compact mode (`--no-pipes`)
+- Full Python API with `FileTree` class
+
 ## Installation
+
+PyleTree needs Python 3.10 or later.
 
 ### From PyPI
 
@@ -52,11 +79,6 @@ git clone https://github.com/davi-furtado/pyletree.git
 cd pyletree
 pip install -e .
 ```
-
-## Documentation
-
-- Live docs: https://davi-furtado.github.io/pyletree
-- Docs are automatically rebuilt on push to `main` via GitHub Actions.
 
 ## Usage
 
@@ -398,7 +420,7 @@ project/
 └── README.md
 ```
 
-### Text-only mode (`-o`)
+### Text-only mode (`-t`)
 
 ```text
 project/
@@ -472,23 +494,33 @@ project/ (5.6 KB)
 }
 ```
 
-## Features
+## Development
 
-- Clean and readable tree output
-- `.gitignore` support (it does not ignore either the `.git` directory or the `.gitignore` file; if you want to ignore them, add them to the ignore patterns)
-- Custom ignore patterns
-- Include-only filter patterns with smart directory inclusion
-- Depth limiting
-- Flexible sorting (alphabetical, directories/files first, by size)
-- Reverse sort order
-- File and directory size display
-- Path-focused tree view
-- Text-only mode with configurable indentation
-- Dictionary (JSON) output format
-- Optional compact mode (`--no-pipes`)
-- Full Python API with `FileTree` class
+```bash
+git clone https://github.com/davi-furtado/pyletree.git
+cd pyletree
+uv sync --all-groups
+uv run pytest
+uv run ruff check .
+```
 
-## Release History
+### Documentation
+
+- Live docs: https://davi-furtado.github.io/pyletree
+- Docs are automatically rebuilt on push to `main` via GitHub Actions.
+
+## Release history
+
+### 2.8.1
+
+- The CLI no longer fails on Windows when the output is redirected; it is forced to UTF-8.
+
+### 2.8.0
+
+- The minimum Python version is now 3.10.
+- Gitignore-style negations (`!pattern`) work in `ignore`, and `.gitignore` files in subdirectories are honored.
+- `FileTree` raises `ValueError` for contradictory options.
+- Fixes for symlink loops, filters and caches.
 
 ### 2.7.0
 
@@ -611,6 +643,8 @@ Bug fixes & Improvements
 
 - Initial release
 
+Every version is in the [CHANGELOG](https://github.com/davi-furtado/pyletree/blob/main/CHANGELOG.md).
+
 ## Contributing
 
 Contributions are welcome! Whether you're reporting bugs, requesting features, or submitting code, please follow these guidelines:
@@ -625,13 +659,13 @@ Contributions are welcome! Whether you're reporting bugs, requesting features, o
 ### Before Submitting a PR
 
 - Run the CLI locally to test your changes: `python -m pyletree . -dl 1`
-- Test the Python API: `python -c "from pyletree import FileTree; print(FileTree('.')"`
+- Test the Python API: `python -c "from pyletree import FileTree; print(FileTree('.'))"`
 - Update README, docs, and docstrings if your changes affect the user-facing API
 - Update CHANGELOG.md with your changes
 
 ### Code Standards
 
-See [`.github/copilot-instructions.md`](.github/copilot-instructions.md) for detailed conventions:
+See [`.github/copilot-instructions.md`](https://github.com/davi-furtado/pyletree/blob/main/.github/copilot-instructions.md) for detailed conventions:
 
 - Python style, docstring format, type hints
 - CLI argument naming and grouping
@@ -649,15 +683,13 @@ Version bumps in `pyproject.toml` trigger automatic:
 2. Package build (wheel + source dist)
 3. PyPI publication
 
-For repository maintainers: See [AGENTS.md](AGENTS.md) for full architecture and contribution workflow.
+For repository maintainers: See [AGENTS.md](https://github.com/davi-furtado/pyletree/blob/main/AGENTS.md) for full architecture and contribution workflow.
 
 ## Authors
 
-Davi Reis Furtado
-
-**Original RP Tree Author:**
-Leodanis Pozo Ramos
+- [Davi Reis Furtado](https://github.com/davi-furtado)
+- Leodanis Pozo Ramos: author of the original RP Tree
 
 ## License
 
-_PyleTree_ is distributed under the MIT license. See [LICENSE](LICENSE) for more information.
+_PyleTree_ is distributed under the MIT license. See [LICENSE](https://github.com/davi-furtado/pyletree/blob/main/LICENSE) for more information.
