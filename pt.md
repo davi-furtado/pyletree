@@ -53,6 +53,17 @@ cd pyletree
 pip install -e .
 ```
 
+### Com Docker
+
+Em vez dos passos acima, com o [Docker](https://docs.docker.com/get-started/get-docker/) instalado, rode na pasta do projeto:
+
+```bash
+docker build -t pyletree .
+docker run --rm -v "${PWD}:/data:ro" pyletree
+```
+
+O segundo comando mostra a pasta atual, que aparece com o nome `data/`. As opções vão no fim, por exemplo `pyletree -dl 2`.
+
 ## Como usar
 
 ```bash
