@@ -8,7 +8,7 @@ _Ferramenta de linha de comando simples e rápida para gerar árvores de diretó
 [![PyPI](https://img.shields.io/pypi/v/pyletree?style=for-the-badge&logo=pypi&logoColor=white&color=orange)](https://pypi.org/project/pyletree/)
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=for-the-badge)](https://github.com/davi-furtado/pyletree/blob/main/LICENSE)
 
-🇧🇷 Português | [🇺🇸 English](https://github.com/davi-furtado/pyletree/blob/main/README.md)
+[🇺🇸 English](https://github.com/davi-furtado/pyletree/blob/main/README.md) | 🇧🇷 Português
 
 [Ver a documentação](https://davi-furtado.github.io/pyletree/) (em inglês)
 
