@@ -520,6 +520,59 @@ uv run ruff check .
 - Live docs: https://davi-furtado.github.io/pyletree
 - Docs are automatically rebuilt on push to `main` via GitHub Actions.
 
+### Structure
+
+Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); the comments were added by hand:
+
+```text
+pyletree/
+├── .github/
+│   ├── agents/
+│   │   ├── demonstrate-understanding.agent.md
+│   │   ├── github-actions-expert.agent.md
+│   │   ├── project-documenter.agent.md
+│   │   └── python-mcp-expert.agent.md
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.yml
+│   │   └── feature_request.yml
+│   ├── workflows/
+│   │   ├── catch_version.py
+│   │   ├── ci.yml       # checks the code on every push and pull request
+│   │   ├── docs.yml     # publishes the documentation
+│   │   └── release.yml
+│   ├── copilot-instructions.md
+│   └── PULL_REQUEST_TEMPLATE.md
+├── docs/                # documentation website
+│   ├── assets/
+│   │   └── capa.webp
+│   ├── api.md
+│   ├── index.md
+│   └── usage.md
+├── src/
+│   └── pyletree/
+│       ├── __init__.py
+│       ├── __main__.py
+│       ├── cli.py       # command-line options
+│       ├── py.typed
+│       └── pyletree.py  # tree generation and Python API
+├── tests/               # automated tests
+│   └── test_pyletree.py
+├── .dockerignore
+├── .editorconfig
+├── .gitignore
+├── .mcp.json
+├── .python-version
+├── AGENTS.md
+├── CHANGELOG.md
+├── Dockerfile           # Docker image
+├── LICENSE
+├── pt.md                # this README in Portuguese
+├── pyproject.toml
+├── README.md
+├── uv.lock
+└── zensical.toml        # documentation website settings
+```
+
 ## Release history
 
 ### 2.8.1
