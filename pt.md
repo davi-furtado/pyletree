@@ -156,6 +156,59 @@ uv run ruff check .
 
 A documentação do site é publicada pelo GitHub Actions a cada push na `main`.
 
+### Estrutura
+
+Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); os comentários foram acrescentados à mão:
+
+```text
+pyletree/
+├── .github/
+│   ├── agents/
+│   │   ├── demonstrate-understanding.agent.md
+│   │   ├── github-actions-expert.agent.md
+│   │   ├── project-documenter.agent.md
+│   │   └── python-mcp-expert.agent.md
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.yml
+│   │   └── feature_request.yml
+│   ├── workflows/
+│   │   ├── catch_version.py
+│   │   ├── ci.yml       # confere o código a cada push e pull request
+│   │   ├── docs.yml     # publicação da documentação
+│   │   └── release.yml
+│   ├── copilot-instructions.md
+│   └── PULL_REQUEST_TEMPLATE.md
+├── docs/                # site da documentação
+│   ├── assets/
+│   │   └── capa.webp
+│   ├── api.md
+│   ├── index.md
+│   └── usage.md
+├── src/
+│   └── pyletree/
+│       ├── __init__.py
+│       ├── __main__.py
+│       ├── cli.py       # opções da linha de comando
+│       ├── py.typed
+│       └── pyletree.py  # geração da árvore e API Python
+├── tests/               # testes automáticos
+│   └── test_pyletree.py
+├── .dockerignore
+├── .editorconfig
+├── .gitignore
+├── .mcp.json
+├── .python-version
+├── AGENTS.md
+├── CHANGELOG.md
+├── Dockerfile           # imagem Docker
+├── LICENSE
+├── pt.md
+├── pyproject.toml
+├── README.md            # este README em inglês
+├── uv.lock
+└── zensical.toml        # configuração do site da documentação
+```
+
 ## Histórico de versões
 
 - **2.8.1** (08/12/2026): o programa não falha mais no Windows quando a saída é redirecionada.
