@@ -527,11 +527,6 @@ Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -
 ```text
 pyletree/
 ├── .github/
-│   ├── agents/
-│   │   ├── demonstrate-understanding.agent.md
-│   │   ├── github-actions-expert.agent.md
-│   │   ├── project-documenter.agent.md
-│   │   └── python-mcp-expert.agent.md
 │   ├── ISSUE_TEMPLATE/
 │   │   ├── bug_report.yml
 │   │   └── feature_request.yml
@@ -540,7 +535,6 @@ pyletree/
 │   │   ├── ci.yml       # checks the code on every push and pull request
 │   │   ├── docs.yml     # publishes the documentation
 │   │   └── release.yml
-│   ├── copilot-instructions.md
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── docs/                # documentation website
 │   ├── assets/
@@ -729,11 +723,7 @@ Contributions are welcome! Whether you're reporting bugs, requesting features, o
 
 ### Code Standards
 
-See [`.github/copilot-instructions.md`](https://github.com/davi-furtado/pyletree/blob/main/.github/copilot-instructions.md) for detailed conventions:
-
-- Python style, docstring format, type hints
-- CLI argument naming and grouping
-- Testing practices (when implemented)
+See [AGENTS.md](https://github.com/davi-furtado/pyletree/blob/main/AGENTS.md#key-patterns-and-conventions) for the CLI and API conventions. Public functions and methods need type hints and Google-style docstrings.
 
 ### Reporting Issues
 
