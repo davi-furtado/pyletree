@@ -30,7 +30,7 @@ Please describe how to test your changes:
 ## Checklist
 
 - [ ] I have tested my changes locally (CLI and Python API if applicable)
-- [ ] My code follows the style conventions in `copilot-instructions.md`
+- [ ] My code follows the style conventions in `AGENTS.md`
 - [ ] I have added/updated documentation (README, docs, docstrings)
 - [ ] I have updated the CHANGELOG (if applicable)
 - [ ] The changes do not introduce new dependencies (or I've updated `pyproject.toml`)

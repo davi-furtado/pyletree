@@ -25,10 +25,9 @@ pyletree/
 │   ├── usage.md            # CLI usage guide
 │   └── api.md              # Python API reference
 ├── .github/
-│   ├── workflows/
-│   │   ├── release.yml     # PyPI release automation
-│   │   └── docs.yml        # Docs deployment
-│   └── agents/             # Custom Copilot agents
+│   └── workflows/
+│       ├── release.yml     # PyPI release automation
+│       └── docs.yml        # Docs deployment
 ├── pyproject.toml          # UV project config and dependencies
 ├── zensical.toml           # Docs site configuration
 ├── uv.lock                 # Dependency lock file

@@ -163,11 +163,6 @@ Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -gi
 ```text
 pyletree/
 ├── .github/
-│   ├── agents/
-│   │   ├── demonstrate-understanding.agent.md
-│   │   ├── github-actions-expert.agent.md
-│   │   ├── project-documenter.agent.md
-│   │   └── python-mcp-expert.agent.md
 │   ├── ISSUE_TEMPLATE/
 │   │   ├── bug_report.yml
 │   │   └── feature_request.yml
@@ -176,7 +171,6 @@ pyletree/
 │   │   ├── ci.yml       # confere o código a cada push e pull request
 │   │   ├── docs.yml     # publicação da documentação
 │   │   └── release.yml
-│   ├── copilot-instructions.md
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── docs/                # site da documentação
 │   ├── assets/
