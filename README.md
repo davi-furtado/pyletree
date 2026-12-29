@@ -553,6 +553,7 @@ pyletree/
 │   └── test_pyletree.py
 ├── .dockerignore
 ├── .editorconfig
+├── .gitattributes
 ├── .gitignore
 ├── .python-version
 ├── AGENTS.md
