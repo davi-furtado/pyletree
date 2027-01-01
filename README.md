@@ -543,7 +543,6 @@ pyletree/
 ├── docs/                # documentation website
 │   ├── assets/
 │   │   ├── capa.svg
-│   │   ├── capa.webp
 │   │   └── logo.svg     # PyleTree logo
 │   ├── stylesheets/     # documentation colors
 │   ├── api.md

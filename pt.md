@@ -179,7 +179,6 @@ pyletree/
 ├── docs/                # site da documentação
 │   ├── assets/
 │   │   ├── capa.svg
-│   │   ├── capa.webp
 │   │   └── logo.svg     # logo do PyleTree
 │   ├── stylesheets/     # cores da documentação
 │   ├── api.md
