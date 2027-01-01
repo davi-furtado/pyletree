@@ -4,9 +4,10 @@
 
 _Ferramenta de linha de comando simples e rápida para gerar árvores de diretórios._
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<img src="https://raw.githubusercontent.com/davi-furtado/pyletree/main/.github/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
+
 [![PyPI](https://img.shields.io/pypi/v/pyletree?style=for-the-badge&logo=pypi&logoColor=white&color=orange)](https://pypi.org/project/pyletree/)
-[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=for-the-badge)](https://github.com/davi-furtado/pyletree/blob/main/LICENSE)
+[![Licença MIT](https://raw.githubusercontent.com/davi-furtado/pyletree/main/.github/icons/licenca-mit.svg)](https://github.com/davi-furtado/pyletree/blob/main/LICENSE)
 
 [🇺🇸 English](https://github.com/davi-furtado/pyletree/blob/main/README.md) | 🇧🇷 Português
 
@@ -158,7 +159,7 @@ A documentação do site é publicada pelo GitHub Actions a cada push na `main`.
 
 ### Estrutura
 
-Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); os comentários foram acrescentados à mão:
+Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n -i ".github/icons/*"`); os comentários foram acrescentados à mão:
 
 ```text
 pyletree/
@@ -166,6 +167,7 @@ pyletree/
 │   ├── ISSUE_TEMPLATE/
 │   │   ├── bug_report.yml
 │   │   └── feature_request.yml
+│   ├── icons/           # imagens deste README e os links delas
 │   ├── workflows/
 │   │   ├── catch_version.py
 │   │   ├── ci.yml       # confere o código a cada push e pull request

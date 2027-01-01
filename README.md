@@ -4,9 +4,10 @@
 
 _A simple and fast CLI tool to generate directory tree diagrams._
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<img src="https://raw.githubusercontent.com/davi-furtado/pyletree/main/.github/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
+
 [![PyPI](https://img.shields.io/pypi/v/pyletree?style=for-the-badge&logo=pypi&logoColor=white&color=orange)](https://pypi.org/project/pyletree/)
-[![License MIT](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](https://github.com/davi-furtado/pyletree/blob/main/LICENSE)
+[![License MIT](https://raw.githubusercontent.com/davi-furtado/pyletree/main/.github/icons/license-mit.svg)](https://github.com/davi-furtado/pyletree/blob/main/LICENSE)
 
 🇺🇸 English | [🇧🇷 Português](https://github.com/davi-furtado/pyletree/blob/main/pt.md)
 
@@ -522,7 +523,7 @@ uv run ruff check .
 
 ### Structure
 
-Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); the comments were added by hand:
+Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n -i ".github/icons/*"`); the comments were added by hand:
 
 ```text
 pyletree/
@@ -530,6 +531,7 @@ pyletree/
 │   ├── ISSUE_TEMPLATE/
 │   │   ├── bug_report.yml
 │   │   └── feature_request.yml
+│   ├── icons/           # images of this README and their links
 │   ├── workflows/
 │   │   ├── catch_version.py
 │   │   ├── ci.yml       # checks the code on every push and pull request
