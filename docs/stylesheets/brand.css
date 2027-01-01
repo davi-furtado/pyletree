@@ -1,0 +1,43 @@
+/* PyleTree colors: pine, branch yellow and leaf green, as in assets/logo.svg */
+:root {
+  --md-primary-fg-color: #12372a;
+  --md-primary-fg-color--light: #1d5440;
+  --md-primary-fg-color--dark: #0b241b;
+}
+
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #17694b;
+  --md-accent-fg-color: #0f7a53;
+  --md-accent-fg-color--transparent: #0f7a531a;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #a8e6bf;
+  --md-accent-fg-color: #ffd343;
+  --md-accent-fg-color--transparent: #ffd3431a;
+}
+
+/* the theme only shows the logo on wide screens: the header carries the color */
+.md-header,
+.md-header[data-md-state] {
+  background-color: var(--md-primary-fg-color);
+  color: #f3fbf5;
+}
+
+.md-header .md-search__button,
+.md-header .md-source {
+  color: #f3fbf5;
+}
+
+.md-header .md-search__button {
+  background-color: #1d5440;
+}
+
+.md-header .md-search__button::before {
+  background-color: #f3fbf5;
+}
+
+.md-header .md-search__button::after {
+  background-color: #12372a;
+  color: #f3fbf5;
+}
