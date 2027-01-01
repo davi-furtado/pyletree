@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/davi-furtado/pyletree/main/docs/assets/logo.svg" width="128" height="128" alt="" />
+
 # PyleTree
 
 _A simple and fast CLI tool to generate directory tree diagrams._
@@ -540,7 +542,9 @@ pyletree/
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── docs/                # documentation website
 │   ├── assets/
-│   │   └── capa.webp
+│   │   ├── capa.webp
+│   │   └── logo.svg     # PyleTree logo
+│   ├── stylesheets/     # documentation colors
 │   ├── api.md
 │   ├── index.md
 │   └── usage.md

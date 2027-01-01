@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>PyleTree</title>
+  <rect width="256" height="256" rx="60" fill="#12372a" />
+  <path
+    d="M76 133h61a39 39 0 0 0 0-78H76v118q0 24 24 24h32"
+    fill="none"
+    stroke="#ffd343"
+    stroke-width="28"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect x="160" y="175" width="44" height="44" rx="11" fill="#a8e6bf" />
+</svg>

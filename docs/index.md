@@ -1,3 +1,5 @@
+![PyleTree logo](assets/logo.svg){ width="96" }
+
 # PyleTree
 
 PyleTree is a simple CLI tool for generating directory tree diagrams.
