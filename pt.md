@@ -6,8 +6,7 @@
 
 _Ferramenta de linha de comando simples e rápida para gerar árvores de diretórios._
 
-<img src="https://raw.githubusercontent.com/davi-furtado/pyletree/main/.github/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
-
+![Python](https://raw.githubusercontent.com/davi-furtado/pyletree/main/.github/icons/python.svg)
 [![PyPI](https://img.shields.io/pypi/v/pyletree?style=for-the-badge&logo=pypi&logoColor=white&color=orange)](https://pypi.org/project/pyletree/)
 [![Licença MIT](https://raw.githubusercontent.com/davi-furtado/pyletree/main/.github/icons/licenca-mit.svg)](https://github.com/davi-furtado/pyletree/blob/main/LICENSE)
 
