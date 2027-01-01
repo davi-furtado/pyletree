@@ -21,7 +21,7 @@ _Ferramenta de linha de comando simples e rápida para gerar árvores de diretó
 
 O PyleTree mostra a estrutura de uma pasta em forma de árvore, no terminal ou no seu próprio código Python. É um fork do RP Tree, de Leodanis Pozo Ramos. O programa e a documentação são em inglês.
 
-![PyleTree no terminal, mostrando um projeto com o tamanho dos arquivos e das pastas](https://raw.githubusercontent.com/davi-furtado/pyletree/main/docs/assets/capa.svg)
+![O comando pyletree no terminal, mostrando as pastas e os arquivos de um projeto pequeno](https://raw.githubusercontent.com/davi-furtado/pyletree/main/docs/assets/capa.svg)
 
 ## Funcionalidades
 
