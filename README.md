@@ -21,7 +21,7 @@ _A simple and fast CLI tool to generate directory tree diagrams._
 
 PyleTree prints the structure of a folder as a tree, in the terminal or from your own Python code. It is a fork of RP Tree, by Leodanis Pozo Ramos.
 
-![PyleTree in the terminal, showing a project with file and folder sizes](https://raw.githubusercontent.com/davi-furtado/pyletree/main/docs/assets/capa.webp)
+![PyleTree in the terminal, showing a project with file and folder sizes](https://raw.githubusercontent.com/davi-furtado/pyletree/main/docs/assets/capa.svg)
 
 ### Table of contents
 
@@ -542,6 +542,7 @@ pyletree/
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── docs/                # documentation website
 │   ├── assets/
+│   │   ├── capa.svg
 │   │   ├── capa.webp
 │   │   └── logo.svg     # PyleTree logo
 │   ├── stylesheets/     # documentation colors
