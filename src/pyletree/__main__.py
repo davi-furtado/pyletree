@@ -10,7 +10,8 @@ from .pyletree import FileTree
 
 
 def _ensure_utf8_output() -> None:
-    """Make stdout able to print box-drawing characters when redirected.
+    """
+    Make stdout able to print box-drawing characters when redirected.
 
     On Windows, piped output defaults to a legacy code page (e.g. cp1252)
     that cannot encode the tree characters.
@@ -24,7 +25,8 @@ def _ensure_utf8_output() -> None:
 
 
 def main() -> None:
-    """Execute the pyletree CLI entry point.
+    """
+    Execute the pyletree CLI entry point.
 
     Parses command-line arguments, configures FileTree, and prints the
     selected output format.
