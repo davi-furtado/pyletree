@@ -34,7 +34,8 @@ def _format_path(path: Path, backslashed_paths: bool = False) -> str:
 
 
 def _format_size(size_val: int | float | str) -> str:
-    """Format a size value as a human-readable string.
+    """
+    Format a size value as a human-readable string.
 
     Accepts an integer, float, or already formatted string.
     Returns a readable unit string such as "1.2 KB" or "3 B".
@@ -52,7 +53,8 @@ def _format_size(size_val: int | float | str) -> str:
 
 
 class FileTree:
-    """Generate a filesystem tree representation for a root directory.
+    """
+    Generate a filesystem tree representation for a root directory.
 
     The tree supports filtering, ignoring patterns, sorting, and
     both textual and dictionary output.
@@ -81,7 +83,8 @@ class FileTree:
         filter_patterns: Sequence[str] | None = None,
         reverse: bool = False,
     ) -> None:
-        """Initialize a FileTree with directory traversal options.
+        """
+        Initialize a FileTree with directory traversal options.
 
         Parameters are the same as the CLI options and control how the
         directory tree is generated, filtered, sorted, and formatted.
@@ -204,7 +207,8 @@ class FileTree:
         return entry.is_dir() and not self._is_loop(entry)
 
     def _get_size(self, path: Path) -> int:
-        """Return the cached size for a path.
+        """
+        Return the cached size for a path.
 
         Compute directories recursively. Files and symlinks return their
         file size. Directories return the cumulative size of their contents,
